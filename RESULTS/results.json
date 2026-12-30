@@ -3038,6 +3038,19 @@
             "gtw_version": "1.0"
         },
         {
+            "vendor": "Easy_Health",
+            "application_id": "EasyCare",
+            "version": "1.0",
+            "doc_type": [
+                "RSA"
+            ],
+            "service": [
+                "VALIDATION"
+            ],
+            "date": "2026-12-14",
+            "gtw_version": "1.0"
+        },
+        {
             "vendor": "EBITSRL",
             "equiv_names": [
                 "EBIT",
